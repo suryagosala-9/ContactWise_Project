@@ -1,7 +1,5 @@
 # ContactWise — Who Should a Bank Contact First?
 
-### A reproducible Data Science portfolio case study | Python · SQL · Statistics · Scikit-learn
-
 **Business question:** A bank can contact only a limited number of records from its
 historical campaign pool. Can we build a defensible *pre-contact ranking* that
 prioritizes likely subscriptions, while accounting for time drift, uncertainty,
@@ -195,13 +193,6 @@ presented as real findings.
 - **Costs:** Illustrative value and cost assumptions are not actual bank data.
 - **External validity:** Historical Portuguese campaigns from 2008–2010 do not
   demonstrate current performance in the US or elsewhere.
-
-## Interview story
-
-See [`docs/INTERVIEW_STORY.md`](docs/INTERVIEW_STORY.md) and
-[`docs/DECISIONS.md`](docs/DECISIONS.md) for the trade-offs and an honest
-2-minute walkthrough. See [`docs/THREE_WEEK_PLAN.md`](docs/THREE_WEEK_PLAN.md)
-if you want to extend this from a reproducible core into a polished portfolio.
 
 ## License
 
